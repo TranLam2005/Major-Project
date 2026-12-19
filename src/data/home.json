@@ -1,0 +1,1050 @@
+{
+  "logo": "./images/logo.webp",
+  "slides": [
+    {
+      "image": "./images/slide0.webp",
+      "url": "https://parfumerie.vn/collections/all"
+    },
+    {
+      "image": "./images/slide1.webp",
+      "url": "https://parfumerie.vn/collections/all"
+    },
+    {
+      "image": "./images/slide2.webp",
+      "url": "https://parfumerie.vn/collections/all"
+    },
+    {
+      "image": "./images/slide3.webp",
+      "url": "https://parfumerie.vn/collections/all"
+    }
+  ],
+  "categories": [
+    {
+      "name": "NƯỚC HOA NAM",
+      "url": "https://parfumerie.vn/nuoc-hoa-nam-chinh-hang",
+      "banner": "./images/category0.webp",
+      "products": [
+        {
+          "name": "Creed Aventus For Men EDP",
+          "url": "https://parfumerie.vn/creed-aventus-for-men-edp",
+          "image": "./images/p0-0.webp",
+          "price": "795.000₫ - 7.800.000₫"
+        },
+        {
+          "name": "Jean Paul Gaultier Le Male Le Parfum",
+          "url": "https://parfumerie.vn/jean-paul-gaultier-le-male-le-parfum",
+          "image": "./images/p0-1.webp",
+          "price": "325.000₫ - 3.550.000₫"
+        },
+        {
+          "name": "Creed Wild Vetiver EDP",
+          "url": "https://parfumerie.vn/creed-wild-vetiver-edp",
+          "image": "./images/p0-2.webp",
+          "price": "975.000₫ - 8.300.000₫"
+        },
+        {
+          "name": "Dior Sauvage EDP",
+          "url": "https://parfumerie.vn/dior-sauvage-edp",
+          "image": "./images/p0-3.webp",
+          "price": "395.000₫ - 4.250.000₫"
+        },
+        {
+          "name": "Tom Ford Ombré Leather EDP",
+          "url": "https://parfumerie.vn/tom-ford-ombre-leather-edp",
+          "image": "./images/p0-4.webp",
+          "price": "575.000₫ - 5.700.000₫"
+        },
+        {
+          "name": "Xerjoff Naxos EDP",
+          "url": "https://parfumerie.vn/xerjoff-naxos-edp",
+          "image": "./images/p0-5.webp",
+          "price": "685.000₫ - 5.900.000₫"
+        },
+        {
+          "name": "Ex Nihilo Blue Talisman EDP",
+          "url": "https://parfumerie.vn/ex-nihilo-blue-talisman-edp",
+          "image": "./images/p0-6.webp",
+          "price": "895.000₫ - 8.500.000₫"
+        },
+        {
+          "name": "Guerlain L’Heure Bleue EDP",
+          "url": "https://parfumerie.vn/guerlain-l-heure-bleue-edp",
+          "image": "./images/p0-7.webp",
+          "price": "695.000₫ - 5.800.000₫"
+        },
+        {
+          "name": "Chanel Bleu De Chanel EDP",
+          "url": "https://parfumerie.vn/bleu-de-chanel-edp",
+          "image": "./images/p0-8.webp",
+          "price": "495.000₫ - 4.550.000₫"
+        },
+        {
+          "name": "Yves Saint Laurent La Nuit De L'Homme EDT",
+          "url": "https://parfumerie.vn/yves-saint-laurent-la-nuit-de-l-homme-edt",
+          "image": "./images/p0-9.webp",
+          "price": "365.000₫ - 4.550.000₫"
+        },
+        {
+          "name": "Versace Pour Homme EDT",
+          "url": "https://parfumerie.vn/nuoc-hoa-nam-versace-pour-homme-edt",
+          "image": "./images/p0-10.webp",
+          "price": "265.000₫ - 2.180.000₫"
+        },
+        {
+          "name": "Maison Margiela Replica Jazz Club EDT",
+          "url": "https://parfumerie.vn/maison-margiela-replica-jazz-club-edt",
+          "image": "./images/p0-11.webp",
+          "price": "385.000₫ - 3.350.000₫"
+        },
+        {
+          "name": "Giorgio Armani Acqua Di Giò Pour Homme EDT",
+          "url": "https://parfumerie.vn/nuoc-hoa-nam-giorgio-armani-acqua-di-gio-pour-homme-edt",
+          "image": "./images/p0-12.webp",
+          "price": "295.000₫ - 2.550.000₫"
+        },
+        {
+          "name": "Versace Eros For Men EDT",
+          "url": "https://parfumerie.vn/versace-eros-for-men-edt",
+          "image": "./images/p0-13.webp",
+          "price": "285.000₫ - 2.480.000₫"
+        },
+        {
+          "name": "Roja Dove Elysium Pour Homme EDP",
+          "url": "https://parfumerie.vn/roja-dove-elysium-pour-homme-parfum-cologne",
+          "image": "./images/p0-14.webp",
+          "price": "775.000₫ - 6.500.000₫"
+        },
+        {
+          "name": "Tom Ford Oud Wood EDP",
+          "url": "https://parfumerie.vn/tom-ford-oud-wood-edp",
+          "image": "./images/p0-15.webp",
+          "price": "775.000₫ - 7.900.000₫"
+        },
+        {
+          "name": "Kilian Black Phantom Memento Mori EDP",
+          "url": "https://parfumerie.vn/kilian-black-phantom-memento-mori-edp",
+          "image": "./images/p0-16.webp",
+          "price": "995.000₫ - 8.500.000₫"
+        },
+        {
+          "name": "Xerjoff Casamorati Mefisto EDP",
+          "url": "https://parfumerie.vn/xerjoff-casamorati-mefisto",
+          "image": "./images/p0-17.webp",
+          "price": "695.000₫ - 6.200.000₫"
+        },
+        {
+          "name": "Mancera Paris Cedrat Boise EDP",
+          "url": "https://parfumerie.vn/mancera-paris-cedrat-boise-edp",
+          "image": "./images/p0-18.webp",
+          "price": "355.000₫ - 2.950.000₫"
+        },
+        {
+          "name": "Roja Dove Oceania Parfum",
+          "url": "https://parfumerie.vn/roja-dove-oceania-parfum",
+          "image": "./images/p0-19.webp",
+          "price": "975.000₫ - 8.900.000₫"
+        }
+      ]
+    },
+    {
+      "name": "NƯỚC HOA NỮ",
+      "url": "https://parfumerie.vn/nuoc-hoa-nu-chinh-hang",
+      "banner": "./images/category1.webp",
+      "products": [
+        {
+          "name": "Yves Saint Laurent Libre Berry Crush EDP",
+          "url": "https://parfumerie.vn/yves-saint-laurent-libre-berry-crush-edp",
+          "image": "./images/p1-0.webp",
+          "price": "595.000₫ - 4.850.000₫"
+        },
+        {
+          "name": "Narciso Rodriguez For Her Pure Musc Blanc EDP Intense",
+          "url": "https://parfumerie.vn/narciso-rodriguez-for-her-pure-musc-blanc-edp-intense",
+          "image": "./images/p1-1.webp",
+          "price": "4.586.000₫ 4.150.000₫"
+        },
+        {
+          "name": "Parfums De Marly Valaya EDP",
+          "url": "https://parfumerie.vn/parfums-de-marly-valaya-edp",
+          "image": "./images/p1-2.webp",
+          "price": "995.000₫ - 7.200.000₫"
+        },
+        {
+          "name": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait De Parfum",
+          "url": "https://parfumerie.vn/maison-francis-kurkdjian-baccarat-rouge-540-extrait-de-parfum",
+          "image": "./images/p1-3.webp",
+          "price": "1.200.000₫ - 10.800.000₫"
+        },
+        {
+          "name": "Parfums De Marly Delina EDP",
+          "url": "https://parfumerie.vn/parfums-de-marly-delina-edp",
+          "image": "./images/p1-4.webp",
+          "price": "935.000₫ - 6.850.000₫"
+        },
+        {
+          "name": "Le Labo Another 13 EDP",
+          "url": "https://parfumerie.vn/le-labo-another-13-edp",
+          "image": "./images/p1-5.webp",
+          "price": "875.000₫ - 8.750.000₫"
+        },
+        {
+          "name": "Yves Saint Laurent Libre EDP",
+          "url": "https://parfumerie.vn/yves-saint-laurent-libre-edp",
+          "image": "./images/p1-6.webp",
+          "price": "485.000₫ - 3.950.000₫"
+        },
+        {
+          "name": "Yves Saint Laurent Black Opium EDP",
+          "url": "https://parfumerie.vn/yves-saint-laurent-black-opium-edp",
+          "image": "./images/p1-7.webp",
+          "price": "485.000₫ - 3.850.000₫"
+        },
+        {
+          "name": "Chanel Coco Mademoiselle EDP",
+          "url": "https://parfumerie.vn/chanel-coco-mademoiselle-edp",
+          "image": "./images/p1-8.webp",
+          "price": "545.000₫ - 4.950.000₫"
+        },
+        {
+          "name": "Narciso Rodriguez Pure Musc For Her EDP",
+          "url": "https://parfumerie.vn/narciso-rodriguez-pure-musc-for-her-edp",
+          "image": "./images/p1-9.webp",
+          "price": "4.262.000₫ 3.500.000₫"
+        },
+        {
+          "name": "Jean Paul Gaultier Scandal EDP",
+          "url": "https://parfumerie.vn/jean-paul-gaultier-scandal-edp",
+          "image": "./images/p1-10.webp",
+          "price": "395.000₫ - 3.350.000₫"
+        },
+        {
+          "name": "Kilian Good Girl Gone Bad",
+          "url": "https://parfumerie.vn/kilian-good-girl-gone-bad-edp",
+          "image": "./images/p1-11.webp",
+          "price": "995.000₫ - 8.500.000₫"
+        },
+        {
+          "name": "Roja Dove Elixir Pour Femme Parfum Cologne",
+          "url": "https://parfumerie.vn/roja-dove-elixir-pour-femme-parfum-cologne",
+          "image": "./images/p1-12.webp",
+          "price": "745.000₫ - 6.500.000₫"
+        },
+        {
+          "name": "Gucci Bloom EDP",
+          "url": "https://parfumerie.vn/gucci-bloom-edp",
+          "image": "./images/p1-13.webp",
+          "price": "375.000₫ - 2.900.000₫"
+        },
+        {
+          "name": "Lancôme La Vie Est Belle L'Eau De Parfum",
+          "url": "https://parfumerie.vn/lancome-la-vie-est-belle-l-eau-de-parfum",
+          "image": "./images/p1-14.webp",
+          "price": "375.000₫ - 3.280.000₫"
+        },
+        {
+          "name": "Narciso Rodriguez For Her EDP",
+          "url": "https://parfumerie.vn/narciso-rodriguez-for-her-edp",
+          "image": "./images/p1-15.webp",
+          "price": "4.262.000₫ 3.500.000₫"
+        },
+        {
+          "name": "Tom Ford Lost Cherry EDP",
+          "url": "https://parfumerie.vn/tom-ford-lost-cherry-edp",
+          "image": "./images/p1-16.webp",
+          "price": "895.000₫ - 9.800.000₫"
+        },
+        {
+          "name": "Louis Vuitton California Dream EDP",
+          "url": "https://parfumerie.vn/louis-vuitton-california-dream-edp",
+          "image": "./images/p1-17.webp",
+          "price": "975.000₫ - 11.500.000₫"
+        },
+        {
+          "name": "Nasomatto Narcotic V. Extrait De Parfum",
+          "url": "https://parfumerie.vn/nasomatto-narcotic-v-extrait-de-parfum",
+          "image": "./images/p1-18.webp",
+          "price": "1.400.000₫ - 4.200.000₫"
+        },
+        {
+          "name": "Moschino Toy 2 For Woman EDP",
+          "url": "https://parfumerie.vn/moschino-toy-2-for-woman-edp",
+          "image": "./images/p1-19.webp",
+          "price": "275.000₫ - 1.990.000₫"
+        }
+      ]
+    },
+    {
+      "name": "Nước hoa Unisex",
+      "url": "https://parfumerie.vn/nuoc-hoa-unisex-chinh-hang",
+      "banner": "./images/category2.webp",
+      "products": [
+        {
+          "name": "Le Labo Another 13 EDP",
+          "url": "https://parfumerie.vn/le-labo-another-13-edp",
+          "image": "./images/p2-0.webp",
+          "price": "875.000₫ - 8.750.000₫"
+        },
+        {
+          "name": "Diptyque Orphéon EDP",
+          "url": "https://parfumerie.vn/diptyque-orpheon-edp",
+          "image": "./images/p2-1.webp",
+          "price": "725.000₫ - 4.950.000₫"
+        },
+        {
+          "name": "Louis Vuitton Imagination EDP",
+          "url": "https://parfumerie.vn/louis-vuitton-imagination-edp",
+          "image": "./images/p2-2.webp",
+          "price": "1.150.000₫ - 11.500.000₫"
+        },
+        {
+          "name": "Initio Musk Therapy Extrait De Parfum",
+          "url": "https://parfumerie.vn/initio-musk-therapy-extrait-de-parfum",
+          "image": "./images/p2-3.webp",
+          "price": "955.000₫ - 6.900.000₫"
+        },
+        {
+          "name": "Creed Silver Mountain Water",
+          "url": "https://parfumerie.vn/creed-silver-mountain-water",
+          "image": "./images/p2-4.webp",
+          "price": "695.000₫ - 6.600.000₫"
+        },
+        {
+          "name": "Kilian Angels' Share EDP",
+          "url": "https://parfumerie.vn/kilian-angels-share-edp",
+          "image": "./images/p2-5.webp",
+          "price": "945.000₫ - 5.700.000₫"
+        },
+        {
+          "name": "Tom Ford Ombré Leather EDP",
+          "url": "https://parfumerie.vn/tom-ford-ombre-leather-edp",
+          "image": "./images/p2-6.webp",
+          "price": "575.000₫ - 5.700.000₫"
+        },
+        {
+          "name": "Diptyque Fleur de Peau EDP",
+          "url": "https://parfumerie.vn/diptyque-fleur-de-peau-edp",
+          "image": "./images/p2-7.webp",
+          "price": "725.000₫ - 4.950.000₫"
+        },
+        {
+          "name": "Diptyque L’Eau Papier EDT",
+          "url": "https://parfumerie.vn/diptyque-l-eau-papier-edt",
+          "image": "./images/p2-8.webp",
+          "price": "545.000₫ - 4.500.000₫"
+        },
+        {
+          "name": "Le Labo Santal 33 EDP",
+          "url": "https://parfumerie.vn/le-labo-santal-33-edp",
+          "image": "./images/p2-9.webp",
+          "price": "855.000₫ - 8.500.000₫"
+        },
+        {
+          "name": "Tom Ford Oud Wood EDP",
+          "url": "https://parfumerie.vn/tom-ford-oud-wood-edp",
+          "image": "./images/p2-10.webp",
+          "price": "775.000₫ - 7.900.000₫"
+        },
+        {
+          "name": "Diptyque Tam Dao EDP",
+          "url": "https://parfumerie.vn/diptyque-tam-dao-edp",
+          "image": "./images/p2-11.webp",
+          "price": "695.000₫ - 4.850.000₫"
+        },
+        {
+          "name": "Louis Vuitton California Dream EDP",
+          "url": "https://parfumerie.vn/louis-vuitton-california-dream-edp",
+          "image": "./images/p2-12.webp",
+          "price": "975.000₫ - 11.500.000₫"
+        },
+        {
+          "name": "Roja Dove Amber Aoud Parfum",
+          "url": "https://parfumerie.vn/roja-dove-amber-aoud-parfum",
+          "image": "./images/p2-13.webp",
+          "price": "1.890.000₫ - 15.500.000₫"
+        },
+        {
+          "name": "Maison Francis Kurkdjian Grand Soir EDP",
+          "url": "https://parfumerie.vn/maison-francis-kurkdjian-grand-soir-edp",
+          "image": "./images/p2-14.webp",
+          "price": "695.000₫ - 6.950.000₫"
+        },
+        {
+          "name": "Maison Francis Kurkdjian Paris Baccarat Rouge 540 EDP",
+          "url": "https://parfumerie.vn/maison-francis-kurkdjian-paris-baccarat-rouge-540-edp",
+          "image": "./images/p2-15.webp",
+          "price": "795.000₫ - 7.350.000₫"
+        },
+        {
+          "name": "Tom Ford Black Orchid EDP",
+          "url": "https://parfumerie.vn/tom-ford-black-orchid-edp",
+          "image": "./images/p2-16.webp",
+          "price": "495.000₫ - 4.300.000₫"
+        },
+        {
+          "name": "Atelier Des Ors Rose Omeyyade EDP",
+          "url": "https://parfumerie.vn/atelier-des-ors-rose-omeyyade-edp",
+          "image": "./images/p2-17.webp",
+          "price": "675.000₫ - 6.450.000₫"
+        },
+        {
+          "name": "Mancera Paris Cedrat Boise EDP",
+          "url": "https://parfumerie.vn/mancera-paris-cedrat-boise-edp",
+          "image": "./images/p2-18.webp",
+          "price": "355.000₫ - 2.950.000₫"
+        },
+        {
+          "name": "Louis Vuitton Cactus Garden EDP",
+          "url": "https://parfumerie.vn/louis-vuitton-cactus-garden-edp",
+          "image": "./images/p2-19.webp",
+          "price": "975.000₫ - 11.500.000₫"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "name": "Valentine 2026: Chọn nước hoa sớm để không chọn vội",
+      "url": "https://parfumerie.vn/valentine-2026-chon-nuoc-hoa-som-de-khong-chon-voi",
+      "image": "./images/news0.webp",
+      "date": "Đăng bởi Nhân viên Parfumerie - 08/02/2026",
+      "summary": "14/2 năm nay lại trùng với thời điểm giao mùa, khi năm cũ sắp khép lại để nhường chỗ cho một khởi..."
+    },
+    {
+      "name": "Chuẩn bị mùi hương cho Tết 2026: Vì sao nên mua sớm?",
+      "url": "https://parfumerie.vn/chuan-bi-mui-huong-cho-tet-2026-vi-sao-nen-mua-som",
+      "image": "./images/news1.webp",
+      "date": "Đăng bởi Nhân viên Parfumerie - 27/01/2026",
+      "summary": "Tết 2026 gần kề, việc chọn mùi hương dùng tết từ sớm dần trở thành một thói quen. Không phải vì v..."
+    },
+    {
+      "name": "TOP 3 Mùi Hương Phù Hợp Để Hẹn Hò Khi Đông Về",
+      "url": "https://parfumerie.vn/top-3-mui-huong-phu-hop-nhat-de-hen-ho-khi-dong-ve",
+      "image": "./images/news2.webp",
+      "date": "Đăng bởi Nhân viên Parfumerie - 20/12/2025",
+      "summary": "Mỗi mùa lạnh trôi qua đều gắn liền với những kỷ niệm rất riêng: những buổi tối trời se lạnh, ánh ..."
+    },
+    {
+      "name": "“Thư Viện Mùi Hương” - Món Quà Đặc Biệt Dành Cho 20/11",
+      "url": "https://parfumerie.vn/thu-vien-mui-huong-mon-qua-dac-biet-danh-cho-20-11",
+      "image": "./images/news3.webp",
+      "date": "Đăng bởi PARFUMERIEVN - 16/11/2025",
+      "summary": "Không chỉ là một chai nước hoa đơn lẻ, “Thư Viện Mùi Hương” là bộ quà tặng gồm nhiều mùi hương nh..."
+    },
+    {
+      "name": "Gợi ý mùi hương thích hợp làm quà tặng 20/10 cho người phụ nữ của bạn",
+      "url": "https://parfumerie.vn/goi-y-mui-huong-thich-hop-lam-qua-tang-20-10-cho-nguoi-phu-nu-cua-ban",
+      "image": "./images/news4.webp",
+      "date": "Đăng bởi PARFUMERIEVN - 16/10/2025",
+      "summary": "Hơn cả một món quà, mùi hương nước hoa chính là sự thấu hiểu và yêu thương sâu sắc nhất mà chúng ..."
+    },
+    {
+      "name": "Hãy để hương thơm lan tỏa hơi ấm của ngày Tết Đoàn Viên",
+      "url": "https://parfumerie.vn/hay-de-huong-thom-lan-toa-hoi-am-cua-ngay-tet-doan-vien",
+      "image": "./images/news5.webp",
+      "date": "Đăng bởi PARFUMERIEVN - 01/10/2025",
+      "summary": "Hãy cùng nhau chậm lại một chút, tận hưởng những khoảnh khắc yên bình, chọn cho mình một món quà ..."
+    }
+  ],
+  "footer": [
+    {
+      "name": "Về Parfumerie",
+      "links": [
+        {
+          "name": "Trang chủ",
+          "url": "./"
+        },
+        {
+          "name": "Giới thiệu",
+          "url": "https://parfumerie.vn/gioi-thieu-ve-parfumerie"
+        },
+        {
+          "name": "Sản phẩm",
+          "url": "https://parfumerie.vn/collections/all"
+        },
+        {
+          "name": "Liên hệ",
+          "url": "https://parfumerie.vn/lien-he"
+        }
+      ]
+    },
+    {
+      "name": "Hướng dẫn",
+      "links": [
+        {
+          "name": "Hướng dẫn mua hàng",
+          "url": "https://parfumerie.vn/chinh-sach-thanh-toan-va-huong-dan-mua-hang"
+        },
+        {
+          "name": "Hướng dẫn thanh toán",
+          "url": "https://parfumerie.vn/chinh-sach-thanh-toan-va-huong-dan-mua-hang"
+        },
+        {
+          "name": "Hướng dẫn kiểm hàng",
+          "url": "https://parfumerie.vn/chinh-sach-kiem-hang"
+        },
+        {
+          "name": "Điều khoản sử dụng",
+          "url": "https://parfumerie.vn/dieu-khoan-su-dung"
+        }
+      ]
+    },
+    {
+      "name": "Chính sách",
+      "links": [
+        {
+          "name": "Chính sách mua hàng",
+          "url": "https://parfumerie.vn/chinh-sach-mua-hang"
+        },
+        {
+          "name": "Chính sách bảo mật thông tin",
+          "url": "https://parfumerie.vn/chinh-sach-bao-mat-thong-tin"
+        },
+        {
+          "name": "Chính sách giao hàng",
+          "url": "https://parfumerie.vn/chinh-sach-giao-hang"
+        },
+        {
+          "name": "Chính sách đổi trả - bảo hành",
+          "url": "https://parfumerie.vn/chinh-sach-doi-tra-bao-hanh"
+        },
+        {
+          "name": "Chính sách bảo mật thanh toán",
+          "url": "https://parfumerie.vn/chinh-sach-bao-mat-thanh-toan"
+        }
+      ]
+    },
+    {
+      "name": "Hỗ trợ",
+      "links": [
+        {
+          "name": "Tìm kiếm",
+          "url": "https://parfumerie.vn/search"
+        },
+        {
+          "name": "Đăng nhập",
+          "url": "https://parfumerie.vn/account/login"
+        },
+        {
+          "name": "Đăng ký",
+          "url": "https://parfumerie.vn/account/register"
+        },
+        {
+          "name": "Cộng tác viên",
+          "url": "https://parfumerie.vn/tro-thanh-thuc-tap-sinh-khoi-nghiep-cung-parfumerie"
+        }
+      ]
+    },
+    {
+      "name": "Phương thức thanh toán",
+      "links": []
+    },
+    {
+      "name": "Kết nối với chúng tôi",
+      "links": [
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com/parfumerie.vn"
+        },
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/parfumerievn.official"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/channel/UCwuyhgbbp4JznOtTu1N23nA"
+        },
+        {
+          "name": "Google Maps",
+          "url": "https://www.google.com/maps?cid=2969134008302038888"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "image": "./images/contact0.webp",
+      "url": "https://m.me/parfumerie.vn"
+    },
+    {
+      "image": "./images/contact1.webp",
+      "url": "https://zalo.me/0888070308"
+    },
+    {
+      "image": "./images/contact2.webp",
+      "url": "tel:0888070308"
+    }
+  ],
+  "menu": [
+    {
+      "name": "Trang chủ",
+      "url": "./",
+      "items": []
+    },
+    {
+      "name": "Giới thiệu",
+      "url": "https://parfumerie.vn/gioi-thieu-ve-parfumerie",
+      "items": []
+    },
+    {
+      "name": "Thương hiệu",
+      "url": "https://parfumerie.vn/",
+      "items": [
+        {
+          "name": "AFNAN",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-afnan"
+        },
+        {
+          "name": "AMOUAGE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-amouage"
+        },
+        {
+          "name": "ARMAF",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-armaf"
+        },
+        {
+          "name": "BURBERRY",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-burberry"
+        },
+        {
+          "name": "BVLGARI",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-bvlgari"
+        },
+        {
+          "name": "CAROLINA HERRERA",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-carolina-herrera"
+        },
+        {
+          "name": "CHANEL",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-chanel"
+        },
+        {
+          "name": "CALVIN KLEIN",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-calvin-klein"
+        },
+        {
+          "name": "CREED",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-creed"
+        },
+        {
+          "name": "DOLCE & GABBANA",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-dolce-gabbana"
+        },
+        {
+          "name": "DIOR",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-dior"
+        },
+        {
+          "name": "DIPTYQUE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-diptyque"
+        },
+        {
+          "name": "FREDERIC MALLE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-frederic-malle"
+        },
+        {
+          "name": "GIORGIO ARMANI",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-giorgio-armani"
+        },
+        {
+          "name": "GUCCI",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-gucci"
+        },
+        {
+          "name": "JO MALONE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-j-o-malone"
+        },
+        {
+          "name": "JEAN PAUL GAUTIER",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-jean-paul-gaultier"
+        },
+        {
+          "name": "KILIAN",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-kilian"
+        },
+        {
+          "name": "LANCOME",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-lancome"
+        },
+        {
+          "name": "LE LABO",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-le-labo"
+        },
+        {
+          "name": "MAISON MARGIELA",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-maison-margiela"
+        },
+        {
+          "name": "MARC JACOBS",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-marc-jacobs"
+        },
+        {
+          "name": "MAISON FRANCIS KURKDJIAN",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-maison-francis-kurkdjian"
+        },
+        {
+          "name": "MONTALE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-montale"
+        },
+        {
+          "name": "NARCISO RODRIGUEZ",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-narciso-rodriguez"
+        },
+        {
+          "name": "ROJA DOVE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-roja-dove"
+        },
+        {
+          "name": "SALVATORE FERRAGAMO",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-salvatore-ferragamo"
+        },
+        {
+          "name": "VERSACE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-versace"
+        },
+        {
+          "name": "YSL",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-yves-saint-laurent"
+        },
+        {
+          "name": "HERMES",
+          "url": "https://parfumerie.vn/hermes"
+        },
+        {
+          "name": "TOM FORD",
+          "url": "https://parfumerie.vn/tom-ford"
+        },
+        {
+          "name": "MONT BLANC",
+          "url": "https://parfumerie.vn/mont-blanc"
+        },
+        {
+          "name": "MOSCHINO",
+          "url": "https://parfumerie.vn/moschino"
+        },
+        {
+          "name": "CLIVE CHRISTIAN",
+          "url": "https://parfumerie.vn/clive-christian"
+        },
+        {
+          "name": "PACO RANBANNE",
+          "url": "https://parfumerie.vn/paco-ranbanne"
+        },
+        {
+          "name": "ALREHAB",
+          "url": "https://parfumerie.vn/alrehab"
+        },
+        {
+          "name": "ALFRED DUNHILL",
+          "url": "https://parfumerie.vn/alfred-dunhill"
+        },
+        {
+          "name": "XERJOFF",
+          "url": "https://parfumerie.vn/xerjoff"
+        },
+        {
+          "name": "DAVIDOFF",
+          "url": "https://parfumerie.vn/davidoff"
+        },
+        {
+          "name": "SERGE LUTENS",
+          "url": "https://parfumerie.vn/serge-lutens"
+        },
+        {
+          "name": "LATTAFA",
+          "url": "https://parfumerie.vn/lattafa"
+        },
+        {
+          "name": "FLORIS",
+          "url": "https://parfumerie.vn/floris"
+        },
+        {
+          "name": "PARFUMS de MARLY",
+          "url": "https://parfumerie.vn/parfums-de-marly"
+        },
+        {
+          "name": "MANCERA",
+          "url": "https://parfumerie.vn/mancera"
+        },
+        {
+          "name": "AL HARAMAIN",
+          "url": "https://parfumerie.vn/al-haramain"
+        },
+        {
+          "name": "DIESEL",
+          "url": "https://parfumerie.vn/diesel"
+        },
+        {
+          "name": "ETAT LIBRE D'ORANGE",
+          "url": "https://parfumerie.vn/etat-libre-d-orange"
+        },
+        {
+          "name": "NISHANE",
+          "url": "https://parfumerie.vn/nishane"
+        },
+        {
+          "name": "FRANCK BOCLET",
+          "url": "https://parfumerie.vn/franck-boclet"
+        },
+        {
+          "name": "KENZO",
+          "url": "https://parfumerie.vn/kenzo"
+        },
+        {
+          "name": "ATELIER DES ORS",
+          "url": "https://parfumerie.vn/atelier-des-ors"
+        },
+        {
+          "name": "CHLOÉ",
+          "url": "https://parfumerie.vn/chloe"
+        },
+        {
+          "name": "LOUIS VUITTON",
+          "url": "https://parfumerie.vn/louis-vuitton"
+        },
+        {
+          "name": "VICTORIA’S SECRET",
+          "url": "https://parfumerie.vn/victoria-s-secret"
+        },
+        {
+          "name": "NASOMATTO",
+          "url": "https://parfumerie.vn/nasomatto"
+        },
+        {
+          "name": "LALIQUE",
+          "url": "https://parfumerie.vn/lalique"
+        },
+        {
+          "name": "NAUTICA",
+          "url": "https://parfumerie.vn/nautica"
+        },
+        {
+          "name": "THOMAS KOSMALA",
+          "url": "https://parfumerie.vn/thomas-kosmala"
+        },
+        {
+          "name": "PENHALIGON'S",
+          "url": "https://parfumerie.vn/penhaligon-s"
+        },
+        {
+          "name": "VIKTOR & ROLF",
+          "url": "https://parfumerie.vn/viktor-rolf"
+        },
+        {
+          "name": "TOMMY HILFIGER",
+          "url": "https://parfumerie.vn/tommy-hilfiger"
+        },
+        {
+          "name": "RALPH LAUREN",
+          "url": "https://parfumerie.vn/ralph-lauren"
+        },
+        {
+          "name": "JIMMY CHOO",
+          "url": "https://parfumerie.vn/jimmy-choo"
+        },
+        {
+          "name": "JULIETTE HAS A GUN",
+          "url": "https://parfumerie.vn/juliette-has-a-gun"
+        },
+        {
+          "name": "MCM",
+          "url": "https://parfumerie.vn/mcm"
+        },
+        {
+          "name": "THE MERCHANT OF VENICE",
+          "url": "https://parfumerie.vn/the-merchant-of-venice"
+        },
+        {
+          "name": "BOND NO.9",
+          "url": "https://parfumerie.vn/bond-no-9"
+        },
+        {
+          "name": "NACHO VIDAL",
+          "url": "https://parfumerie.vn/nacho-vidal"
+        },
+        {
+          "name": "MISSONI",
+          "url": "https://parfumerie.vn/missoni"
+        },
+        {
+          "name": "BUTTERFLY THAI PERFUME",
+          "url": "https://parfumerie.vn/butterfly-thai-perfume"
+        },
+        {
+          "name": "ORTO PARISI",
+          "url": "https://parfumerie.vn/orto-parisi"
+        },
+        {
+          "name": "MAD ET LEN",
+          "url": "https://parfumerie.vn/mad-et-len"
+        },
+        {
+          "name": "ATTAR COLLECTION",
+          "url": "https://parfumerie.vn/attar-collection"
+        },
+        {
+          "name": "THEODOROS KALOTINIS",
+          "url": "https://parfumerie.vn/theodoros-kalotinis"
+        },
+        {
+          "name": "VALENTINO",
+          "url": "https://parfumerie.vn/valentino"
+        },
+        {
+          "name": "CHASING SCENTS",
+          "url": "https://parfumerie.vn/chasing-scents"
+        },
+        {
+          "name": "MAURER & WIRTZ",
+          "url": "https://parfumerie.vn/maurer-wirtz"
+        },
+        {
+          "name": "FLAVIA",
+          "url": "https://parfumerie.vn/flavia"
+        },
+        {
+          "name": "ALEXANDRIA FRAGRANCES",
+          "url": "https://parfumerie.vn/alexandria-fragrances"
+        },
+        {
+          "name": "MASQUE MILANO",
+          "url": "https://parfumerie.vn/masque-milano"
+        },
+        {
+          "name": "MAISON MATINE",
+          "url": "https://parfumerie.vn/maison-matine"
+        },
+        {
+          "name": "MARIE JEANNE",
+          "url": "https://parfumerie.vn/marie-jeanne"
+        },
+        {
+          "name": "GHALA ZAYED",
+          "url": "https://parfumerie.vn/ghala-zayed"
+        },
+        {
+          "name": "DSQUARED2",
+          "url": "https://parfumerie.vn/dsquared2"
+        },
+        {
+          "name": "THIERRY MUGLER",
+          "url": "https://parfumerie.vn/thierry-mugler"
+        },
+        {
+          "name": "Giardini Di Toscana",
+          "url": "https://parfumerie.vn/giardini-di-toscana"
+        },
+        {
+          "name": "INTINIO PARFUMS PRIVES",
+          "url": "https://parfumerie.vn/intinio-parfums-prives"
+        },
+        {
+          "name": "BYREDO",
+          "url": "https://parfumerie.vn/byredo"
+        },
+        {
+          "name": "ELIZABETH ARDEN",
+          "url": "https://parfumerie.vn/elizabeth-arden"
+        },
+        {
+          "name": "LATTAFA",
+          "url": "https://parfumerie.vn/lattafa-1"
+        },
+        {
+          "name": "PRADA",
+          "url": "https://parfumerie.vn/nuoc-hoa-prada"
+        },
+        {
+          "name": "LOEWE",
+          "url": "https://parfumerie.vn/nuoc-hoa-loewe"
+        },
+        {
+          "name": "LES LIQUIDES IMAGINAIRES",
+          "url": "https://parfumerie.vn/les-liquides-imaginaires"
+        },
+        {
+          "name": "MAISON ALHAMBRA",
+          "url": "https://parfumerie.vn/maison-alhambra"
+        },
+        {
+          "name": "BDK PARFUMS",
+          "url": "https://parfumerie.vn/bdk-parfums"
+        },
+        {
+          "name": "EX NIHILO",
+          "url": "https://parfumerie.vn/ex-nihilo"
+        },
+        {
+          "name": "GUERLAIN",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-guerlian"
+        },
+        {
+          "name": "LA RIVE",
+          "url": "https://parfumerie.vn/nuoc-hoa-chinh-hang-thuong-hieu-la-rive"
+        },
+        {
+          "name": "LONGTIEN",
+          "url": "https://parfumerie.vn/longtien"
+        },
+        {
+          "name": "VELIXIR PARFUMS",
+          "url": "https://parfumerie.vn/velixir-parfums"
+        },
+        {
+          "name": "TOOUCH",
+          "url": "https://parfumerie.vn/toouch"
+        },
+        {
+          "name": "ISSEY MIYAKE",
+          "url": "https://parfumerie.vn/issey-miyake"
+        }
+      ]
+    },
+    {
+      "name": "Nước hoa",
+      "url": "https://parfumerie.vn/collections/all",
+      "items": [
+        {
+          "name": "Nước hoa Nam",
+          "url": "https://parfumerie.vn/nuoc-hoa-nam-chinh-hang"
+        },
+        {
+          "name": "Nước hoa Nữ",
+          "url": "https://parfumerie.vn/nuoc-hoa-nu-chinh-hang"
+        },
+        {
+          "name": "Nước hoa Unisex",
+          "url": "https://parfumerie.vn/nuoc-hoa-unisex-chinh-hang"
+        }
+      ]
+    },
+    {
+      "name": "Nước hoa Chiết",
+      "url": "https://parfumerie.vn/nuoc-hoa-chiet",
+      "items": [
+        {
+          "name": "Nước hoa chiết Nam",
+          "url": "https://parfumerie.vn/nuoc-hoa-chiet-nam"
+        },
+        {
+          "name": "Nước hoa chiết Nữ",
+          "url": "https://parfumerie.vn/nuoc-hoa-chiet-nu"
+        }
+      ]
+    },
+    {
+      "name": "Kiến thức",
+      "url": "https://parfumerie.vn/thong-tin",
+      "items": []
+    },
+    {
+      "name": "Blog",
+      "url": "https://parfumerie.vn/blog",
+      "items": []
+    },
+    {
+      "name": "Liên hệ",
+      "url": "https://parfumerie.vn/lien-he",
+      "items": []
+    }
+  ]
+}
