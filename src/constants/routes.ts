@@ -1,6 +1,12 @@
 export const ROUTES = {
   HOME: "/",
 
+  ABOUT: "/gioi-thieu-ve-parfumerie",
+
+  CONTACT: "/lien-he",
+
+  BLOG: "/blog",
+
   SEARCH: "/search",
 
   PRODUCT: "/products",

@@ -455,7 +455,7 @@
         },
         {
           "name": "Giới thiệu",
-          "url": "https://parfumerie.vn/gioi-thieu-ve-parfumerie"
+          "url": "/gioi-thieu-ve-parfumerie"
         },
         {
           "name": "Sản phẩm",
@@ -582,7 +582,7 @@
     },
     {
       "name": "Giới thiệu",
-      "url": "https://parfumerie.vn/gioi-thieu-ve-parfumerie",
+      "url": "/gioi-thieu-ve-parfumerie",
       "items": []
     },
     {
@@ -1038,12 +1038,12 @@
     },
     {
       "name": "Blog",
-      "url": "https://parfumerie.vn/blog",
+      "url": "/blog",
       "items": []
     },
     {
       "name": "Liên hệ",
-      "url": "https://parfumerie.vn/lien-he",
+      "url": "/lien-he",
       "items": []
     }
   ]

@@ -1,5 +1,9 @@
 import { contacts, footer } from "@/data";
 
+import AppLink from "@/components/common/AppLink";
+
+import { CONTACT_INFO } from "@/constants/contact";
+
 export default function Footer() {
   return (
     <footer className="bg-brand text-white">
@@ -9,9 +13,14 @@ export default function Footer() {
             <h3 className="font-bold mb-3 uppercase">{group.name}</h3>
             {group.links.length ? (
               <ul className="space-y-2">
-                {group.links.map((a) => (
-                  <li key={a.url}>
-                    <a href={a.url}>{a.name}</a>
+                {group.links.map((item) => (
+                  <li key={item.url}>
+                    <AppLink
+                      href={item.url}
+                      className="transition-colors hover:text-yellow-300"
+                    >
+                      {item.name}
+                    </AppLink>
                   </li>
                 ))}
               </ul>
@@ -38,17 +47,30 @@ export default function Footer() {
             )}
           </section>
         ))}
-        <section className="md:col-span-2 leading-7">
-          <h3 className="font-bold mb-2">THÔNG TIN LIÊN HỆ</h3>Hộ Kinh doanh
-          PARFUMERIE
-          <br />
-          Số ĐKKD 41H8185878 cấp ngày 24/3/2022 tại UBND Quận 8, TPHCM
-          <br />
-          Địa chỉ: 1F Quốc lộ 50, P.5, Q.8, TPHCM
-          <br />
-          Điện thoại: <a href="tel:0888070308">0888070308</a>
-          <br />
-          Email: <a href="mailto:info@parfumerie.vn">info@parfumerie.vn</a>
+        <section className="space-y-2 text-sm leading-6">
+          <h3 className="mb-4 font-bold uppercase">
+            Thông tin liên hệ
+          </h3>
+
+          <p>
+            Địa chỉ: {CONTACT_INFO.address}
+          </p>
+
+          <p>
+            Điện thoại:{" "}
+
+            <a href={`tel:${CONTACT_INFO.phone}`}>
+              {CONTACT_INFO.phone}
+            </a>
+          </p>
+
+          <p>
+            Email:{" "}
+
+            <a href={`mailto:${CONTACT_INFO.email}`}>
+              {CONTACT_INFO.email}
+            </a>
+          </p>
         </section>
       </div>
       <div className="bg-black/25 text-center py-3 text-xs">

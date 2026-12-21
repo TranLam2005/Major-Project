@@ -23,7 +23,15 @@ import SearchPage from "@/pages/search/SearchPage";
 
 import ProductDetailPage from "@/pages/product/ProductDetailPage";
 
+import AboutPage from "./pages/about/AboutPage";
+
+import ContactPage from "./pages/contact/ContactPage";
+
+import BlogPage from "./pages/blog/BlogPage";
+
 import { ROUTES } from "@/constants/routes";
+import BlogLayout from "./layouts/BlogLayout";
+import BlogDetailPage from "./pages/blog/BlogDetailPage";
 
 function App() {
   return (
@@ -31,13 +39,24 @@ function App() {
       <Route element={<MainLayout />}>
         {/* Home */}
 
+          <Route
+            path={ROUTES.HOME}
+            element={<HomePage />}
+          />
+
         <Route
-          path={ROUTES.HOME}
-          element={<HomePage />}
+          path={ROUTES.CONTACT}
+          element={<ContactPage />}
         />
+
         <Route
-          path={`${ROUTES.PRODUCT}/:slug}`}
+          path={`${ROUTES.PRODUCT}/:slug`}
           element={<ProductDetailPage />}
+        />
+
+        <Route
+          path={ROUTES.ABOUT}
+          element={<AboutPage />}
         />
 
         <Route
@@ -91,6 +110,21 @@ function App() {
           <Route
             path={ROUTES.AUTH.REGISTER_SUCCESS}
             element={<RegisterSuccessPage />}
+          />
+        </Route>
+
+        <Route
+          path={ROUTES.BLOG}
+          element={<BlogLayout />}
+        >
+          <Route
+            index
+            element={<BlogPage />}
+          />
+
+          <Route
+            path=":slug"
+            element={<BlogDetailPage />}
           />
         </Route>
       </Route>

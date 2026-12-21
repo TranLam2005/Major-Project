@@ -1,1 +1,42 @@
-{}
+{
+  "https://parfumerie.vn/jean-paul-gaultier-le-male-le-parfum": {
+    "brand": "Jean Paul Gaultier",
+    "specs": {
+      "Giới tính": "Nam",
+      "Xuất xứ": "Pháp",
+      "Hương đầu": "Bạch Đậu Khấu",
+      "Hương giữa": "Hoa Oải Hương, Iris",
+      "Hương cuối": "Vani, Oriental note, Hương Gỗ."
+    },
+    "images": [
+      "https://bizweb.dktcdn.net/100/429/123/products/7fc45450-aa20-4fe8-ad4e-cd3a92b0d1d8.jpg?v=1636958118433",
+      "https://bizweb.dktcdn.net/100/429/123/products/le-male-parfum-125ml-jpeg.jpg?v=1648551198980"
+    ],
+    "variants": [
+      {
+        "volume": "Chiết 10ml",
+        "price": 325000,
+        "sku": "PVN681",
+        "available": true
+      },
+      {
+        "volume": "Chiết 20ml",
+        "price": 635000,
+        "sku": "PVN1419",
+        "available": true
+      },
+      {
+        "volume": "Chiết 30ml",
+        "price": 950000,
+        "sku": "PVN1420",
+        "available": true
+      },
+      {
+        "volume": "Fullbox 125ml",
+        "price": 3550000,
+        "sku": "PVN1421",
+        "available": true
+      }
+    ]
+  }
+}
